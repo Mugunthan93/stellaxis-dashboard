@@ -55,8 +55,9 @@ out="$(hook "ffmpeg trim video" s4)"; [ "$out" = " [exit 0]" ] && ok "missing ca
 echo '{broken' > "$HOME/.claude/reels/catalog.json"
 out="$(hook "ffmpeg trim video" s5)"; [ "$out" = " [exit 0]" ] && ok "broken catalog: silent exit 0" || bad "broken catalog"
 mv "$T/c.json" "$HOME/.claude/reels/catalog.json"
-t0=$(date +%s%N); for i in 1 2 3 4 5 6 7 8 9 10; do hook "add captions with ffmpeg $i" "t$i" >/dev/null; done
-echo "   average hook time: $(( ($(date +%s%N)-t0)/10000000 )) ms"
+ms() { python3 -I -c 'import time; print(int(time.time()*1000))'; }
+t0=$(ms); for i in 1 2 3 4 5 6 7 8 9 10; do hook "add captions with ffmpeg $i" "t$i" >/dev/null; done
+echo "   average hook time: $(( ($(ms)-t0)/10 )) ms (includes timing overhead)"
 
 echo "== verdicts and approval"
 C="python3 -I $HOME/.claude/reels/reel_catalog.py"
