@@ -1,0 +1,2 @@
+anti-slop lint: 3 files, slop score 0 (0 is clean)
+No tells found.

@@ -1,0 +1,67 @@
+anti-slop lint: 1 files, slop score 30 (0 is clean)
+
+[HIGH] S7 7 colour families used as accents (purple×6, blue×3, indigo×1, violet×1, pink×1, fuchsia×1, cyan×1). Pick one accent. (7)
+
+[HIGH] S1 Purple/indigo gradient stop (the default "AI look") (6)
+  App.tsx:4  <div className="min-h-screen bg-gradient-to-br from-indigo-900 via-purple-900 to-violet-800 text-white">
+  App.tsx:6  <span className="text-2xl font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">✨ BillBuddy</span>
+  App.tsx:7  <button className="px-6 py-2 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 shadow-[0_0_20px_rgba(168,85,247,0.6)]">Get Started</
+  App.tsx:10  <h1 className="text-6xl font-extrabold bg-gradient-to-r from-fuchsia-400 via-purple-300 to-cyan-300 bg-clip-text text-transparent">Revolutio
+  App.tsx:13  <button className="px-8 py-4 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 animate-pulse shadow-[0_0_30px_rgba(99,102,241,0.8)]"
+  App.tsx:33  <button className="mt-12 px-10 py-4 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 shadow-[0_0_30px_rgba(168,85,247,0.6)]">Get St
+
+[HIGH] S2 Emoji in UI source (emoji standing in for icons) (5)
+  App.tsx:6  <span className="text-2xl font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">✨ BillBuddy</span>
+  App.tsx:10  <h1 className="text-6xl font-extrabold bg-gradient-to-r from-fuchsia-400 via-purple-300 to-cyan-300 bg-clip-text text-transparent">Revolutio
+  App.tsx:19  {[['⚡', 'Lightning Fast', 'Experience blazing-fast invoicing that elevates your workflow.'], ['🔒', 'Secure', 'Bank-grade security with worl
+  App.tsx:28  <h2 className="text-4xl font-bold">What Our Customers Say 💬</h2>
+  App.tsx:33  <button className="mt-12 px-10 py-4 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 shadow-[0_0_30px_rgba(168,85,247,0.6)]">Get St
+
+[HIGH] C1 Copy that says nothing (stock AI phrase) (4)
+  App.tsx:10  <h1 className="text-6xl font-extrabold bg-gradient-to-r from-fuchsia-400 via-purple-300 to-cyan-300 bg-clip-text text-transparent">Revolutio
+  App.tsx:11  <p className="mt-6 text-xl text-gray-400 max-w-2xl mx-auto">Unlock the power of seamless, AI-driven invoicing. Supercharge your business wit
+  App.tsx:19  {[['⚡', 'Lightning Fast', 'Experience blazing-fast invoicing that elevates your workflow.'], ['🔒', 'Secure', 'Bank-grade security with worl
+  App.tsx:30  <p className="text-lg italic">"BillBuddy is a total game-changer! It transformed the way we do business."</p>
+
+[HIGH] C2 Placeholder or made-up name (1)
+  App.tsx:31  <p className="mt-4 text-gray-400">— John Doe, CEO at Acme Inc</p>
+
+[MEDIUM] C4 Generic CTA label (4)
+  App.tsx:7  <button className="px-6 py-2 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 shadow-[0_0_20px_rgba(168,85,247,0.6)]">Get Started</
+  App.tsx:13  <button className="px-8 py-4 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 animate-pulse shadow-[0_0_30px_rgba(99,102,241,0.8)]"
+  App.tsx:14  <button className="px-8 py-4 rounded-full border border-white/30 backdrop-blur-md">Learn More</button>
+  App.tsx:33  <button className="mt-12 px-10 py-4 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 shadow-[0_0_30px_rgba(168,85,247,0.6)]">Get St
+
+[MEDIUM] A1 Light gray text — likely fails contrast on white (4)
+  App.tsx:11  <p className="mt-6 text-xl text-gray-400 max-w-2xl mx-auto">Unlock the power of seamless, AI-driven invoicing. Supercharge your business wit
+  App.tsx:16  <p className="mt-8 text-sm text-gray-400">Trusted by 10,000+ happy customers • 10x faster invoicing</p>
+  App.tsx:23  <p className="mt-2 text-gray-400">{d}</p>
+  App.tsx:31  <p className="mt-4 text-gray-400">— John Doe, CEO at Acme Inc</p>
+
+[MEDIUM] S3 Glow shadow (glowing buttons/cards) (3)
+  App.tsx:7  <button className="px-6 py-2 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 shadow-[0_0_20px_rgba(168,85,247,0.6)]">Get Started</
+  App.tsx:13  <button className="px-8 py-4 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 animate-pulse shadow-[0_0_30px_rgba(99,102,241,0.8)]"
+  App.tsx:33  <button className="mt-12 px-10 py-4 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 shadow-[0_0_30px_rgba(168,85,247,0.6)]">Get St
+
+[MEDIUM] S4 Gradient text (2)
+  App.tsx:6  <span className="text-2xl font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">✨ BillBuddy</span>
+  App.tsx:10  <h1 className="text-6xl font-extrabold bg-gradient-to-r from-fuchsia-400 via-purple-300 to-cyan-300 bg-clip-text text-transparent">Revolutio
+
+[MEDIUM] S3 Attention animation (pulse/bounce/ping) — usually decoration, not meaning (1)
+  App.tsx:13  <button className="px-8 py-4 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 animate-pulse shadow-[0_0_30px_rgba(99,102,241,0.8)]"
+
+[MEDIUM] C3 Big number — confirm it is real, or remove it (1)
+  App.tsx:16  <p className="mt-8 text-sm text-gray-400">Trusted by 10,000+ happy customers • 10x faster invoicing</p>
+
+[LOW] S5 Glass blur effect (fine once, slop when everywhere) (4)
+  App.tsx:5  <nav className="flex justify-between items-center px-8 py-6 backdrop-blur-md bg-white/10">
+  App.tsx:14  <button className="px-8 py-4 rounded-full border border-white/30 backdrop-blur-md">Learn More</button>
+  App.tsx:20  <div key={t} className="p-8 rounded-3xl bg-white/10 backdrop-blur-md shadow-2xl border border-white/20">
+  App.tsx:29  <div className="mt-10 p-8 rounded-3xl bg-white/10 backdrop-blur-md max-w-2xl mx-auto shadow-xl">
+
+[LOW] L1 Extra-large radius (bubbly default look) (2)
+  App.tsx:20  <div key={t} className="p-8 rounded-3xl bg-white/10 backdrop-blur-md shadow-2xl border border-white/20">
+  App.tsx:29  <div className="mt-10 p-8 rounded-3xl bg-white/10 backdrop-blur-md max-w-2xl mx-auto shadow-xl">
+
+[LOW] S6 3-column grid — check it is not the generic 3 feature cards (1)
+  App.tsx:18  <section className="grid md:grid-cols-3 gap-8 px-8 pb-24 max-w-6xl mx-auto">

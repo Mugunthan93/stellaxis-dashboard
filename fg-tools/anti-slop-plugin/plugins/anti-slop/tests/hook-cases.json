@@ -1,0 +1,22 @@
+[
+  {"prompt": "build a landing page for my bakery", "expect": true},
+  {"prompt": "the dashboard looks generic, make it look professional", "expect": true},
+  {"prompt": "add dark mode and fix the navbar on mobile", "expect": true},
+  {"prompt": "redesign the pricing page", "expect": true},
+  {"prompt": "change the font and colour palette", "expect": true},
+  {"prompt": "convert this to tailwind", "expect": true},
+  {"prompt": "the UI feels like AI slop", "expect": true},
+  {"prompt": "add a settings page with a form", "expect": true, "frontend": true},
+  {"prompt": "add a button to export the table", "expect": true, "frontend": true},
+  {"prompt": "add a button to export the table", "expect": false, "frontend": false},
+  {"prompt": "fix the failing unit tests in the api", "expect": false},
+  {"prompt": "write a sql migration for the orders table", "expect": false, "frontend": true},
+  {"prompt": "why is the docker build slow", "expect": false},
+  {"prompt": "refactor the auth middleware", "expect": false},
+  {"prompt": "build the project and run lint", "expect": false},
+  {"prompt": "/anti-slop pricing page", "expect": false},
+  {"prompt": "run anti-slop on the hero", "expect": false},
+  {"prompt": "summarise this pdf", "expect": false},
+  {"prompt": "git commit and push the deploy script", "expect": false},
+  {"prompt": "quick question: what is a guide rail", "expect": false}
+]

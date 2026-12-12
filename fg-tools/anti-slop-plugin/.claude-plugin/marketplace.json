@@ -1,0 +1,12 @@
+{
+  "name": "fg-design",
+  "owner": { "name": "Mugunthan" },
+  "description": "Mugunthan's own design plugins for Claude Code",
+  "plugins": [
+    {
+      "name": "anti-slop",
+      "source": "./plugins/anti-slop",
+      "description": "Suggests a full anti-slop design pass on UI work and builds each project its own DESIGN.md"
+    }
+  ]
+}

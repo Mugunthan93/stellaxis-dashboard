@@ -1,0 +1,9 @@
+{
+  "name": "anti-slop",
+  "displayName": "Anti-slop design",
+  "version": "0.1.0",
+  "description": "Turns vibe-coded UI into a professional design system: per-project PRODUCT.md and DESIGN.md, a slop lint, and a Playwright screenshot check at 375px and desktop. A prompt hook suggests it when work looks like UI/UX.",
+  "author": { "name": "Mugunthan" },
+  "license": "UNLICENSED",
+  "keywords": ["design", "ui", "ux", "design-system", "anti-slop"]
+}

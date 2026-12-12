@@ -1,0 +1,4 @@
+# Add the 14 Adopt and 55 Suggest skills here later (from reel-tools-tiers.md on the Mac).
+# Same columns as shortlist.tsv, tab separated. tier = Adopt or Suggest.
+# verdict = keep | limit | remove | not reviewed  (keep goes in approved, remove never goes in)
+# name	repo	path	tier	verdict	purpose	keywords	note
